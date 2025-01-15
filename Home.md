@@ -8,5 +8,5 @@ Welcome to the Project42 wiki!
 | **Project Presentation** | 10%   | Friday, April 4      | Pre-recorded 7-minute video covering problem, data, model, results, and live demonstration.        | [ ]        |
 | **Final Deliverable**  | 20%     | Friday, April 4      | Group report on methodology and results, plus individual contribution summary.                     | [ ]        |
 
-
-[Project Proposal](https://github.com/WilliamJWen/Project42/wiki/Project-Proposal)
+- [Progress](https://github.com/WilliamJWen/Project42/wiki/Progress)
+- [Project Proposal](https://github.com/WilliamJWen/Project42/wiki/Project-Proposal)
