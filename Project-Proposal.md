@@ -8,7 +8,7 @@
 
 ## Task Division
 | **Task**                                | **Points** | **Internal Deadline** | **Assignee(s)**         | Status |
-|-----------------------------------------|------------|------------------------|--------------------------| |
+|-----------------------------------------|------------|------------------------|--------------------------|--|
 | Drafting the Introduction               | 4          | YYYY-MM-DD            |         | |
 | Creating Illustration/Figure            | 4          | YYYY-MM-DD            | William       | |
 | Research on Background & Related Work   | 4          | YYYY-MM-DD            |        | |
