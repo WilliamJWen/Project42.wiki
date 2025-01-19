@@ -1,1 +1,3 @@
-Messrs Moony, Wormtail, Padfoot and Prongs are proud to present the marauders' map
+-Facial Recognition
+-License Plate Recognition
+-X-ray
