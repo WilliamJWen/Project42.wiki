@@ -4,6 +4,9 @@
 * accent detection
 * mispronunciation
 * made basketball
+* AI generated picture / Deep Fake Detection
+* Joke Analyzer 
+* Image Captioning
 
 ### Image-Based Projects
 1. **Enhanced Traffic Sign Recognition**  
