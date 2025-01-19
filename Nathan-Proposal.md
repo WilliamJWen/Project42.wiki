@@ -1,1 +1,11 @@
-*
+**"Blue Sky" Idea Generation**
+- Forest fire risk assessor
+- Music recommendation system (using audio)
+- Species identifier from image
+- "Bach" composer (like [this](https://doodles.google/doodle/celebrating-johann-sebastian-bach/) but it actually works)
+  - Same thing but for a different composer
+- Skincare recommendation system (from past experience + images of face)
+- Music style identification (using audio)
+- Recipe generator (based on tastes + available ingredients)
+- Twitter Bot detector
+- Workout/exercise recommendation system (inspired by [Fitbod](https://fitbod.me/))
