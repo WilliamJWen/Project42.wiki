@@ -22,7 +22,10 @@
 | Formatting References                   | 1          | YYYY-MM-DD            |            | |
 | Proofreading and Finalizing Proposal (Structure, Grammar & Mechanics)   | 8      | YYYY-MM-DD            | All Members             | |
 
-## Filtered
-
+## Filtered and Preliminary Research
+* [Bach Composer](https://github.com/WilliamJWen/Project42/wiki/Bach-Composer)
+* [Accent Detector](https://github.com/WilliamJWen/Project42/wiki/Accent-Detector)
+* [Recipe Generator](https://github.com/WilliamJWen/Project42/wiki/Recipe-Generator)
+* [Deepfake Detector](https://github.com/WilliamJWen/Project42/wiki/Deepfake-Detector)
 ## Consolidation
 
