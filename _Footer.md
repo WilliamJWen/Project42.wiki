@@ -1,3 +1,0 @@
--Facial Recognition
--License Plate Recognition
--X-ray
