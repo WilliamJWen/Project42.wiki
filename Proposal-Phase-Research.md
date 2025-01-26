@@ -1,3 +1,7 @@
+# Existing Product
+- [SightEngine](https://sightengine.com/detect-ai-generated-images)
+  * Well Performance, justified by [research](https://arxiv.org/pdf/2404.14581) (good source for dataset and evaluation method?)
+
 # Data Source
 ## Kaggle
 ### Not Very Real
