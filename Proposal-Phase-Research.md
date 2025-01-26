@@ -22,7 +22,11 @@ https://www.kaggle.com/datasets/shavaizbutt/ai-face-dataset-3000-images/data
 - AI and Human Art Classification  
 https://www.kaggle.com/datasets/kausthubkannan/ai-and-human-art-classification
 
-Data Processing 
+# Data Processing 
+William:  
+- Crop all the images to some size: Best not to stretch or compress images
+- Ensure both AI and Real pictures have relatively the same resolution and file type
+
 
 # Architecture
 * CNN:
