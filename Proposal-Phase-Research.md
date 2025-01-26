@@ -1,15 +1,28 @@
-# Data Souce
+# Data Source
 ## Kaggle
 ### Not Very Real
 - aroud 3000 Midjouney Generated Pictures with prompt  
 https://www.kaggle.com/datasets/cyanex1702/midjourney-imagesprompt
-- https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images low resolution
+-  low resolution  
+https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images low resolution
 - https://www.kaggle.com/datasets/cashbowman/ai-generated-images-vs-real-images
-- https://www.kaggle.com/datasets/shahzaibshazoo/detect-ai-generated-faces-high-quality-dataset only for faces
-- https://www.kaggle.com/datasets/jacobheldt/syntheticeue-ai-generated-images-dataset contain images from different sources
-- https://www.kaggle.com/datasets/awsaf49/artifact-dataset This one has a lot of files, but the folder naming is kinda bad
-### HyperReal
-Chameleon Dataset from AIDE(github repo): [tattoo.ysl@gmail.com](mailto:tattoo.ysl@gmail.com)
+- only for faces  
+https://www.kaggle.com/datasets/shahzaibshazoo/detect-ai-generated-faces-high-quality-dataset
+- contains images from different sources
+https://www.kaggle.com/datasets/jacobheldt/syntheticeue-ai-generated-images-dataset
+- This one has a lot of files, but the folder naming is kinda bad
+https://www.kaggle.com/datasets/awsaf49/artifact-dataset 
+
+### Hyper/Very Real
+- Chameleon Dataset from AIDE(GitHub repo): need to email [tattoo.ysl@gmail.com](mailto:tattoo.ysl@gmail.com)
+- 10.8k images: relatively low-resolution. 
+https://www.kaggle.com/datasets/doctorstrange420/real-and-fake-ai-generated-art-images-dataset
+- 3000 Faces  
+https://www.kaggle.com/datasets/shavaizbutt/ai-face-dataset-3000-images/data
+- AI and Human Art Classification  
+https://www.kaggle.com/datasets/kausthubkannan/ai-and-human-art-classification
+
+Data Processing 
 
 # Architecture
 * CNN:
