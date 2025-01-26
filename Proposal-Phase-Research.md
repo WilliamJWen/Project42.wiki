@@ -48,7 +48,21 @@ William:
 - Pretrained Model:ResNet, efficientNet, Vgg(outdated), inception...
 https://www.analyticsvidhya.com/blog/2020/08/top-4-pre-trained-models-for-image-classification-with-python-code/
 
-## Ethical Consideration:
+# Base Line Model
+William:  
+- Simple Neural Network Model(few layers): e.g. Tutorial 3: Cats and Dogs 
+
+# Risk Management
+William:  
+- Quality of Data
+- Hardware Constraints: time (pay for Google Colab Pro to mitigate)
+   * Use Kaggle
+   * Pay for Google Colab Pro to mitigate: 
+   * <img width="1143" alt="image" src="https://github.com/user-attachments/assets/07f9c72f-114c-46bd-88be-394591cc8094" />
+
+
+
+# Ethical Consideration:
 William:
 - Data Collection
   * Privacy Concerns: personal or sensitive images being in the dataset
