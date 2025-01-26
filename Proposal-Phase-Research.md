@@ -61,6 +61,10 @@ William:
 * To address this challenge, we propose a zero-shot entropy-based detector (ZED) that neither needs AI-generated training data nor relies on knowledge of generative architectures to artificially synthesize their artifacts. Inspired by recent works on machine-generated text detection, our idea is to measure how surprising the image under analysis is compared to a model of real images. To this end, we rely on a lossless image encoder that estimates the probability distribution of each pixel given its context. To ensure computational efficiency, the encoder has a multi-resolution architecture and contexts comprise mostly pixels of the lower-resolution version of the [this http URL](http://image.since/) only real images are needed to learn the model, the detector is independent of generator architectures and synthetic training data. 
 * Using a single discriminative feature, the proposed detector achieves state-of-the-art performance. On a wide variety of generative models it achieves an average improvement of more than 3% over the SoTA in terms of accuracy. Code is available at [this https URL](https://grip-unina.github.io/ZED/).
 
-[AIDE](https://github.com/shilinyan99/AIDE)
-* Chameleon Dataset: hard to distinguish for human perception
-* AI generated pictures detection is far from being solved
+[AIDE: A Sanity Check for AI-generated Image Detection](https://github.com/shilinyan99/AIDE)
+* Paperccepted by ICLR 2025
+* Chameleon Dataset(released 2024.12.29): hard to distinguish for human perception
+* AI generated picture detection is far from being solved
+
+[MiRAGeNews: Multimodal Realistic AI-Generated News Detection](https://arxiv.org/html/2410.09045v1)
+* 11 Oct, 2024
