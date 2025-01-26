@@ -15,6 +15,13 @@ The models can be used as a discriminator to help train other models to generate
 
 
 # Architecture
+* CNN:
+Excels at identifying spatial features in images, especially at the pixel level, and unnatural lighting.
+* ResNet:
+Residual Connections: ResNet implement residual connections which is a key feature in avoiding the vanishing gradients problem. Residual connections allow output of any layer of a neural net to be an input of a layer to a non-neighbor layer (jumping over layers).
+Vanishing Gradients problem occurs in the training stage of the neural net when calculating the gradients while back-propagating through multiple layers. Derivative typically decreases by a lot when there are many layers. This causes slow or stalled learning which is a big difficulty in training neural nets.
+PyTorch provides a ton of pre-trained ResNet models.
+
 
 # Paper
 [Zero-Shot Detection of AI-Generated Images (Sept, 2024)](https://grip-unina.github.io/ZED/) 
