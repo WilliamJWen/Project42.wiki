@@ -1,3 +1,24 @@
-# Data Source
+# Data Souce
 ## Kaggle
-[aroud 3000 Midjouney Generated Pictures with prompt](https://www.kaggle.com/datasets/cyanex1702/midjourney-imagesprompt)
+### Not Very Real
+- aroud 3000 Midjouney Generated Pictures with prompt  
+https://www.kaggle.com/datasets/cyanex1702/midjourney-imagesprompt
+- https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images low resolution
+- https://www.kaggle.com/datasets/cashbowman/ai-generated-images-vs-real-images
+- https://www.kaggle.com/datasets/shahzaibshazoo/detect-ai-generated-faces-high-quality-dataset only for faces
+- https://www.kaggle.com/datasets/jacobheldt/syntheticeue-ai-generated-images-dataset contain images from different sources
+- https://www.kaggle.com/datasets/awsaf49/artifact-dataset This one has a lot of files, but the folder naming is kinda bad
+### HyperReal
+Chameleon Dataset from AIDE(github repo): [tattoo.ysl@gmail.com](mailto:tattoo.ysl@gmail.com)
+
+# Architecture
+
+# Paper
+[Zero-Shot Detection of AI-Generated Images (Sept, 2024)](https://grip-unina.github.io/ZED/) 
+* Detecting AI-generated images has become an extraordinarily difficult challenge as new generative architectures emerge on a daily basis with more and more capabilities and unprecedented realism. New versions of many commercial tools, such as DALLE, Midjourney, and Stable Diffusion, have been released recently, and it is impractical to continually update and retrain supervised forensic detectors to handle such a large variety of models. 
+* To address this challenge, we propose a zero-shot entropy-based detector (ZED) that neither needs AI-generated training data nor relies on knowledge of generative architectures to artificially synthesize their artifacts. Inspired by recent works on machine-generated text detection, our idea is to measure how surprising the image under analysis is compared to a model of real images. To this end, we rely on a lossless image encoder that estimates the probability distribution of each pixel given its context. To ensure computational efficiency, the encoder has a multi-resolution architecture and contexts comprise mostly pixels of the lower-resolution version of the [this http URL](http://image.since/) only real images are needed to learn the model, the detector is independent of generator architectures and synthetic training data. 
+* Using a single discriminative feature, the proposed detector achieves state-of-the-art performance. On a wide variety of generative models it achieves an average improvement of more than 3% over the SoTA in terms of accuracy. Code is available at [this https URL](https://grip-unina.github.io/ZED/).
+
+[AIDE](https://github.com/shilinyan99/AIDE)
+* Chameleon Dataset: hard to distinguish for human perception
+* AI generated pictures detection is far from being solved
