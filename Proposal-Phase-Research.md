@@ -29,12 +29,31 @@ William:
 
 
 # Architecture
+Paul:
+
 * CNN:
 Excels at identifying spatial features in images, especially at the pixel level, and unnatural lighting.
 * ResNet:
 Residual Connections: ResNet implement residual connections which is a key feature in avoiding the vanishing gradients problem. Residual connections allow output of any layer of a neural net to be an input of a layer to a non-neighbor layer (jumping over layers).
 Vanishing Gradients problem occurs in the training stage of the neural net when calculating the gradients while back-propagating through multiple layers. Derivative typically decreases by a lot when there are many layers. This causes slow or stalled learning which is a big difficulty in training neural nets.
 PyTorch provides a ton of pre-trained ResNet models.
+
+William:
+- Transfer Learning
+- Pretrainedd CNN model + attention Layer + Fully Connected NN
+- Pretrained Model:ResNet, efficientNet, Vgg(outdated), inception...
+https://www.analyticsvidhya.com/blog/2020/08/top-4-pre-trained-models-for-image-classification-with-python-code/
+
+## Ethical Consideration:
+William:
+- Data Collection
+  * Privacy Concerns: personal or sensitive images being in the dataset
+- Limitation
+  * If Supervised Learning: The model might fail to detect AI-generated pictures from new and unseen generator
+  * Risk of false accusations against legitimate artists
+- Impact of Using
+  * Discourage creative uses of AI
+  * Used as an excuse to surveil the public
 
 # Paper and Github Repo
 [Zero-Shot Detection of AI-Generated Images (Sept, 2024)](https://grip-unina.github.io/ZED/) 
