@@ -30,4 +30,4 @@
 ## Consolidation
 AI-Generated Picture Detection
 
-# [Proposal-Phase-Research](https://github.com/WilliamJWen/Project42/wiki/Proposal-Phase-Research)
+## [Proposal-Phase-Research](https://github.com/WilliamJWen/Project42/wiki/Proposal-Phase-Research)
