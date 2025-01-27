@@ -28,4 +28,6 @@
 * [Recipe Generator](https://github.com/WilliamJWen/Project42/wiki/Recipe-Generator)
 * [Deepfake Detector](https://github.com/WilliamJWen/Project42/wiki/Deepfake-Detector)
 ## Consolidation
+AI-Generated Picture Detection
 
+# [Proposal-Phase-Research](https://github.com/WilliamJWen/Project42/wiki/Proposal-Phase-Research)
