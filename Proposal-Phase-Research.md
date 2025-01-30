@@ -72,7 +72,7 @@ https://www.analyticsvidhya.com/blog/2020/08/top-4-pre-trained-models-for-image-
 
 Nathan:
 - Use the same architecture as in the ZED paper (1. 1+ CNNs, 2. Classifier)
-  - Eliminate at least one of the lower-resolution encoded/CNN layers
+  - Eliminate at least one of the lower-resolution encoded/CNN layers. We don't want our project to become too big; also, they only obtained good results from using the highest layer
   - Maybe use a different encoder?
   - If we end up with a lot of layers in our CNN (likely), use ResNet
 
