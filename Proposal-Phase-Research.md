@@ -48,6 +48,10 @@ Nathan:
 - FFHQ: https://paperswithcode.com/dataset/ffhq
 - LSUN: https://paperswithcode.com/dataset/lsun
 
+### Generated images
+Nathan:
+- https://github.com/grip-unina/DMimageDetection?tab=readme-ov-file
+
 # Data Processing 
 William:  
 - Crop all the images to some size: Best not to stretch or compress images
@@ -86,7 +90,7 @@ Nathan:
   - Or, a very basic CNN (specifics?)
 - Do we want to maybe mention a good, non-baseline model? Something from page 9 of https://arxiv.org/pdf/2409.15875
 https://github.com/peterwang512/CNNDetection
-
+- "Training a classification network to give a real/fake decision for an image using binary cross-entropy loss [49]. The authors take a ResNet-50 [27] pre-trained on ImageNet, and finetune it on ProGAN’s real/fake images (henceforth referred as trained deep network)." (https://arxiv.org/pdf/2302.10174)
 
 # Risk Management
 William:  
