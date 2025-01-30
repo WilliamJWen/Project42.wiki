@@ -7,20 +7,20 @@
 ### [William Proposal](https://github.com/WilliamJWen/Project42/wiki/William-Proposal)
 
 ## Task Division
-| **Task**                                | **Points** | **Internal Deadline** | **Assignee(s)**         | Status |
-|-----------------------------------------|------------|------------------------|--------------------------|--|
-| Drafting the Introduction               | 4          | YYYY-MM-DD            | Vedansh        | |
-| Creating Illustration/Figure            | 4          | YYYY-MM-DD            | William       | |
-| Research on Background & Related Work   | 4          | YYYY-MM-DD            | Nathan       | |
-| Data Processing Section                 | 4          | YYYY-MM-DD            | Paul           | |
-| Drafting Neural Network Architecture    | 2          | YYYY-MM-DD            | Paul           | |
-| Defining Baseline Model                 | 2          | YYYY-MM-DD            | Paul          | |
-| Ethical Considerations Section          | 2          | YYYY-MM-DD            | William         | |
-| Drafting Risk Register                  | 4          | YYYY-MM-DD            | Vedansh        | |
-| Developing Project Plan Table           | 4          | YYYY-MM-DD            | Nathan          | |
-| Setting Up GitHub/Colab Repository      | 1          | YYYY-MM-DD            | William           | |
-| Formatting References                   | 1          | YYYY-MM-DD            |            | |
-| Proofreading and Finalizing Proposal (Structure, Grammar & Mechanics)   | 8      | YYYY-MM-DD            | All Members             | |
+| **Task**                                | **Points** | **Draft Deadline** | **Internal Deadline** | **Assignee(s)**         | Status |
+|-----------------------------------------|------------|--------------------|-----------------------|-------------------------|--------|
+| Drafting the Introduction               | 4          | 02-02              | 02-06                 | Vedansh                 | |
+| Creating Illustration/Figure            | 4          | 02-02              | 02-06                 | William                 | |
+| Research on Background & Related Work   | 4          | 02-02              | 02-06                 | Nathan                  | |
+| Data Processing Section                 | 4          | 02-02              | 02-06                 | Paul & Nathan           | |
+| Drafting Neural Network Architecture    | 2          | 02-02              | 02-06                 | Paul & Nathan           | |
+| Defining Baseline Model                 | 2          | 02-02              | 02-06                 | Paul                    | |
+| Ethical Considerations Section          | 2          | 02-02              | 02-06                 | William                 | |
+| Drafting Risk Register                  | 4          | 02-02              | 02-06                 | Vedansh                 | |
+| Developing Project Plan Table           | 4          | 02-02              | 02-06                 | Nathan                  | |
+| Setting Up GitHub/Colab Repository      | 1          | 02-02              | 02-06                 | William                 | |
+| Formatting References                   | 1          | N/A                | 02-06                 |                         | |
+| Proofreading and Finalizing Proposal (Structure, Grammar & Mechanics) | 8 | N/A | 02-06           | All Members             | |
 
 ## Filtered and Preliminary Research
 * [Bach Composer](https://github.com/WilliamJWen/Project42/wiki/Bach-Composer)
