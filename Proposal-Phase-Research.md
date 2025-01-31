@@ -5,6 +5,7 @@ Nathan:
   - May require unique methods (https://grip-unina.github.io/ZED/)
 - Important:
   - Identify and prevent mis-/disinformation
+    - Social media sites are interested https://globalmainstreamjournal.com/index.php/IEET/article/view/77/60
   - Prevent reinforcement of AI’s learned biases
 - Goal
   - Given an image, determine if it is AI generated or not (gray area: modified by AI?)
