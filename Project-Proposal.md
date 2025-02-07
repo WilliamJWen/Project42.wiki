@@ -12,14 +12,14 @@
 | Drafting the Introduction               | 4          | 02-02              | 02-06                 | Vedansh                 | |
 | Creating Illustration/Figure            | 4          | 02-02              | 02-06                 | William                 | |
 | Research on Background & Related Work   | 4          | 02-02              | 02-06                 | Nathan                  | |
-| Data Processing Section                 | 4          | 02-02              | 02-06                 | Paul & Nathan           | |
-| Drafting Neural Network Architecture    | 2          | 02-02              | 02-06                 | Paul & Nathan           | |
+| Data Processing Section                 | 4          | 02-02              | 02-06                 | Paul                    | |
+| Drafting Neural Network Architecture    | 2          | 02-02              | 02-06                 | Paul                    | |
 | Defining Baseline Model                 | 2          | 02-02              | 02-06                 | Paul                    | |
 | Ethical Considerations Section          | 2          | 02-02              | 02-06                 | William                 | |
 | Drafting Risk Register                  | 4          | 02-02              | 02-06                 | Vedansh                 | |
 | Developing Project Plan Table           | 4          | 02-02              | 02-06                 | Nathan                  | |
 | Setting Up GitHub/Colab Repository      | 1          | 02-02              | 02-06                 | William                 | |
-| Formatting References                   | 1          | N/A                | 02-06                 |                         | |
+| Formatting References                   | 1          | N/A                | 02-06                 | Nathan                  | |
 | Proofreading and Finalizing Proposal (Structure, Grammar & Mechanics) | 8 | N/A | 02-06           | All Members             | |
 
 ## Filtered and Preliminary Research
