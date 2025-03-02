@@ -8,8 +8,8 @@
 |              | 4          | 02-02              | 02-06                 | Vedansh                 | |
 |            | 4          | 02-02              | 02-06                 | William                 | |
 |    | 4          | 02-02              | 02-06                 | Nathan                  | |
-|                 | 4          | 02-02              | 02-06                 | Paul                    | |
-|    | 2          | 02-02              | 02-06                 | Paul                    | |
+|Research on potential architectures to use for image classification                | 4          | 02-02              | 02-06                 | Paul                    | |
+|Write draft for Data Processing and Architecture section for Project Proposal     | 2          | 02-02              | 02-06                 | Paul                    | |
 |                 | 2          | 02-02              | 02-06                 | Paul                    | |
 |          | 2          | 02-02              | 02-06                 | William                 | |
 |                  | 4          | 02-02              | 02-06                 | Vedansh                 | |
