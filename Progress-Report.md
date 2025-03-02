@@ -1,5 +1,6 @@
 # Progress Report
 
+### Completed And Ongoing Tasks
 | **Task Division**                                | **Points** | **Draft Deadline** | **Internal Deadline** | **Assignee(s)**         | Status |
 |-----------------------------------------|------------|--------------------|-----------------------|-------------------------|--------|
 |              | 4          | 02-02              | 02-06                 | Vedansh                 | |
@@ -15,8 +16,8 @@
 |                  | 1          | N/A                | 02-06                 | Nathan                  | |
 | P | 8 | N/A | 02-06           | All Members             | |
 
-Future Tasks
-| **Task**                                | **Points** | **Draft Deadline** | **Internal Deadline** | **Assignee(s)**         | Status |
+### Future Tasks
+| **Task Division**                                | **Points** | **Draft Deadline** | **Internal Deadline** | **Assignee(s)**         | Status |
 |-----------------------------------------|------------|--------------------|-----------------------|-------------------------|--------|
 |              | 4          | 02-02              | 02-06                 | Vedansh                 | |
 |            | 4          | 02-02              | 02-06                 | William                 | |
