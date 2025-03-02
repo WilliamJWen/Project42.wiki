@@ -16,7 +16,7 @@
 |                  | 1          | N/A                | 02-06                 | Nathan                  | |
 | P | 8 | N/A | 02-06           | All Members             | |
 
-### Future Tasks
+### Future Tasks You'd like to take on
 | **Task Division**                                | **Points** | **Draft Deadline** | **Internal Deadline** | **Assignee(s)**         | Status |
 |-----------------------------------------|------------|--------------------|-----------------------|-------------------------|--------|
 |              | 4          | 02-02              | 02-06                 | Vedansh                 | |
