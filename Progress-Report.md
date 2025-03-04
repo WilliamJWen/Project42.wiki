@@ -18,6 +18,20 @@
 |                  | 1          | N/A                | 02-06                 | Nathan                  | |
 | P | 8 | N/A | 02-06           | All Members             | |
 
+**Nathan Tasks**
+* Project Proposal
+  * Research on Background & Related Work
+  * Wrote Background & Related Work section
+  * Researched and found data sources listed in proposal
+  * Proposed architecture inspired by ZED
+  * Designed and wrote Baseline Model section
+  * Wrote Project Plan section
+  * Revised and formatted document
+* Project
+  * Wrote, trained, tested baseline model
+  * Wrote, trained, tested step 1 of primary model (autoencoder)
+  * Will write baseline model and primary model sections
+
 ### Future Tasks You'd like to take on
 | **Task Division**                                | **Points** | **Draft Deadline** | **Internal Deadline** | **Assignee(s)**         | Status |
 |-----------------------------------------|------------|--------------------|-----------------------|-------------------------|--------|
