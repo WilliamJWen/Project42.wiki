@@ -14,6 +14,7 @@
 | Research existing models trained for similar purposes that could be applied for Transfer Learning | 2 | 02-02 | 02-06 | Paul  ||    
 | Research on Convolutional Auto-encoder Architecture | 2  | 02-02 | 02-06 | William | ✅ |              
 | Split Data for both two step training process | 2 | 02-02 | 02-06 | William | ✅ |
+| Data processing: Reasearch on compression defects removal | 8 | N/A | 02-06 | William| Ongoing |
 | Debugging for basline model | 2 | 02-02 | 02-06 | William | ✅ |
 | Debugging for primary model | 4 | 03-04 | 03-06 | William | Ongoing |
 | Write Data Processing Part of Progress Proposal |2 | 03-04 | 03-06 | William | Not Started |
