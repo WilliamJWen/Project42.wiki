@@ -43,20 +43,12 @@
   * Will write baseline model and primary model sections
 
 ### Future Tasks You'd like to take on
-| **Task Division**                       | **Points** | **Draft Deadline** | **Internal Deadline** | **Assignee(s)** | Status |
-|-----------------------------------------|------------|--------------------|-----------------------|-----------------|--------|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
-| Dummy Task Holder Dummy task holder | 8 | N/A | 02-06 | All Members | Ongoing|
+| **Task Division**                       | **Internal Deadline** | **Hard Deadline** | **Assignee(s)** | Status |
+|-----------------------------------------|-----------------------|-------------------|-----------------|--------|
+| Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
+| Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
+| Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
+| Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
 
 
 ### Research
