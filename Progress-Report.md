@@ -18,8 +18,8 @@
 | Debugging for primary model | 03-06 | 03-07 | William | Ongoing |
 | Write Data Processing Part of Progress Proposal | 03-04 | 03-06 | William | Not Started |
 | Research on Visualization Software| 03-06 | 03-07 | William |Not Started| Not Started |
-| Split Data for both two step training process | 03-06 | 03-07 | Someone | |
-| Split Data for both two step training process | 03-06 | 03-07 | Someone | |
+| Split Data for both two step training process | 03-06 | 03-07 | Paul | Not Started |
+| Split Data for both two step training process | 03-06 | 03-07 | Paul | Not Started|
 | Dummy Task Holder Dummy task holder  | 02-02 | 02-06 | William | Incomplete |
 | Dummy Task Holder Dummy task holder  | N/A | 02-06 | All Members | Ongoing |
 | Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
