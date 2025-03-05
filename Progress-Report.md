@@ -9,9 +9,8 @@
 | Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
 | Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
 | Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
-| Research on potential architectures to use for image classification | 02-02 | 02-06 | Paul | |
-| Write draft for Data Processing and Architectures section for Project Proposal | 02-02 | 02-06 | Paul | |
-| Research existing models trained for similar purposes that could be applied for Transfer Learning | 02-02 | 02-06 | Paul  ||    
+| Write draft for Data Processing and Architectures section for Project Proposal | 03-06 | 03-07 | Paul |Ongoing |
+| Research existing models trained for similar purposes that could be applied for Transfer Learning | 03-02 | 03-06 | Paul  |Ongoing|    
 | Research on Convolutional Auto-encoder Architecture | 03-02 | 03-07 | William | ✅ |              
 | Split Data for both two step training process | 03-01 | 03-07 | William | ✅ |
 | Data processing: Reasearch on compression defects removal | N/A | 03-07 | William| Ongoing |
