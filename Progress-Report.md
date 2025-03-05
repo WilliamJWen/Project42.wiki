@@ -12,15 +12,15 @@
 | Research on potential architectures to use for image classification | 02-02 | 02-06 | Paul | |
 | Write draft for Data Processing and Architectures section for Project Proposal | 02-02 | 02-06 | Paul | |
 | Research existing models trained for similar purposes that could be applied for Transfer Learning | 02-02 | 02-06 | Paul  ||    
-| Research on Convolutional Auto-encoder Architecture | 02-02 | 02-06 | William | ✅ |              
-| Split Data for both two step training process | 02-02 | 02-06 | William | ✅ |
-| Data processing: Reasearch on compression defects removal | N/A | 02-06 | William| Ongoing |
-| Debugging for basline model | 02-02 | 02-06 | William | ✅ |
-| Debugging for primary model | 03-04 | 03-06 | William | Ongoing |
+| Research on Convolutional Auto-encoder Architecture | 03-02 | 03-07 | William | ✅ |              
+| Split Data for both two step training process | 03-01 | 03-07 | William | ✅ |
+| Data processing: Reasearch on compression defects removal | N/A | 03-07 | William| Ongoing |
+| Debugging for basline model | 03-02 | 03-04 | William | ✅ |
+| Debugging for primary model | 03-06 | 03-07 | William | Ongoing |
 | Write Data Processing Part of Progress Proposal | 03-04 | 03-06 | William | Not Started |
-| Research on Visualization Software| 02-02 | 02-06 | William |Not Started| Not Started |
-| Split Data for both two step training process | 02-02 | 02-06 | Someone | |
-| Split Data for both two step training process | 02-02 | 02-06 | Someone | |
+| Research on Visualization Software| 03-06 | 03-07 | William |Not Started| Not Started |
+| Split Data for both two step training process | 03-06 | 03-07 | Someone | |
+| Split Data for both two step training process | 03-06 | 03-07 | Someone | |
 | Dummy Task Holder Dummy task holder  | 02-02 | 02-06 | William | Incomplete |
 | Dummy Task Holder Dummy task holder  | N/A | 02-06 | All Members | Ongoing |
 | Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
