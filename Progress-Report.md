@@ -13,7 +13,8 @@
 | Debugging for baseline model | 03-02 | 03-04 | William | ✅ |
 | Research existing models trained for similar purposes that could be applied for Transfer Learning | 03-02 | 03-06 | Paul  |Ongoing|  
 | Research on Convolutional Auto-encoder Architecture | 03-02 | 03-07 | William | ✅ |    
-| Write Data Processing Part of Progress Proposal | 03-04 | 03-06 | William | Not Started |          
+| Write Data Processing Part of Progress Proposal | 03-04 | 03-06 | William | Not Started |     
+| Build and code primary model | 03-06 | 03-07 | Nathan | ✅ |     
 | Debugging for primary model | 03-06 | 03-07 | William | Ongoing |
 | Research on Visualization Software| 03-06 | 03-07 | William |Not Started| Not Started |
 | Split Data for both two step training process | 03-06 | 03-07 | Paul | Not Started |
