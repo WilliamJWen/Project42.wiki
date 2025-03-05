@@ -18,6 +18,7 @@
 | Build, train, and test baseline model | 03-05 | 03-07 | Nathan | ✅ |     
 | Build, train, and test step 1 of primary model | 03-06 | 03-07 | Nathan | ✅ |     
 | Debugging for primary model | 03-06 | 03-07 | William | Ongoing |
+| Write Baseline Model and Primary Model of Progress Proposal | 03-06 | 03-07 | Nathan | Ongoing |
 | Research on Visualization Software| 03-06 | 03-07 | William |Not Started| Not Started |
 | Split Data for both two step training process | 03-06 | 03-07 | Paul | Not Started |
 | Split Data for both two step training process | 03-06 | 03-07 | Paul | Not Started|
