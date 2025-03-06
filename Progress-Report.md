@@ -5,10 +5,6 @@
 ### Completed And Ongoing Tasks
 | **Task Division**                       | **Internal Deadline** | **Hard Deadline** | **Assignee(s)** | Status |
 |-----------------------------------------|-----------------------|-------------------|-----------------|--------|
-| Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
-| Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
-| Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
-| Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
 | Split Data for both two step training process | 03-01 | 03-07 | William | ✅ |  
 | Debugging for baseline model | 03-02 | 03-04 | William | ✅ |
 | Research existing models trained for similar purposes that could be applied for Transfer Learning | 03-02 | 03-06 | Paul  |Ongoing|  
