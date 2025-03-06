@@ -3,7 +3,7 @@
 - Link to Resnet Transfer Learning Playground: 
 
 ### Completed And Ongoing Tasks
-| **Task Division**                       | **Internal Deadline** | **Hard Deadline** | **Assignee(s)** | Status |
+| **Assigned Task**                       | **Internal Deadline** | **Hard Deadline** | **Assignee(s)** | Status |
 |-----------------------------------------|-----------------------|-------------------|-----------------|--------|
 | Split Data for both two step training process | 03-01 | 03-07 | William | ✅ |  
 | Debugging for baseline model | 03-02 | 03-04 | William | ✅ |
