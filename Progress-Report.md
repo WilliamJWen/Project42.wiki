@@ -1,6 +1,6 @@
 # Progress Report
 - Link to main Gooogle Colab: https://colab.research.google.com/github/WilliamJWen/Project42/blob/main/colab_notebooks/model.ipynb
-- Link to Resnet Transfer Learning Playground: 
+- Link to Resnet Transfer Learning Playground: https://colab.research.google.com/drive/1BltcwRo7RDkh5L4sehQEtoJ3TNJcX_WV
 
 ### Completed And Ongoing Tasks
 | **Assigned Task**                       | **Internal Deadline** | **Hard Deadline** | **Assignee(s)** | Status |
