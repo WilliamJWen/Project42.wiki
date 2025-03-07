@@ -52,4 +52,8 @@
 | Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
 
 
+### List of Thoughts from William
+- Remove normalization step from data preprocessing. Intuition: now the difference between images is small. Using the original 0-255 maybe could magnify the difference.
+- Three step: 1) RestNet: get embedding (2) Decoder to regenerate image (3) Classifier based on pixel-wise difference
+- Use raw AI-generated images / single source like Midjourney
 ### Research
