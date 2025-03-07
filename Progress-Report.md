@@ -7,18 +7,21 @@
 |-----------------------------------------|-----------------------|-------------------|-----------------|--------|
 | Split Data for both two step training process | 03-01 | 03-07 | William | ✅ |  
 | Debugging for baseline model | 03-02 | 03-04 | William | ✅ |
-| Research existing models trained for similar purposes that could be applied for Transfer Learning | 03-02 | 03-06 | Paul  |Ongoing|  
+| Research existing models trained for similar purposes that could be applied for Transfer Learning | 03-02 | 03-06 | Paul  |Ongoing| 
+| Research models applicable of Transfer Learning utilizing tutorials and lab| 03-02 | 03-06 | Vedansh  |Ongoing|  
 | Research on Convolutional Auto-encoder Architecture | 03-02 | 03-07 | William | ✅ |    
 | Write Individual Contributions and Responsibilities of Progress Proposal | 03-04 | 03-06 | Paul | Ongoing |
 | Write Data Processing Part of Progress Proposal | 03-04 | 03-06 | William | Not Started |
 | Build, train, and test baseline model | 03-05 | 03-07 | Nathan | ✅ |     
-| Build, train, and test step 1 of primary model | 03-06 | 03-07 | Nathan | ✅ |     
+| Build, train, and test step 1 of primary model | 03-06 | 03-07 | Nathan | ✅ |  
+| Build alternate transfer learning model | 03-06 | 03-07 | Vedansh | Ongoing |     
 | Debugging for primary model | 03-06 | 03-07 | William | Ongoing |
 | Write Baseline Model and Primary Model of Progress Proposal | 03-06 | 03-07 | Nathan | Ongoing |
 | Research on Visualization Software| 03-06 | 03-07 | William |Not Started| Not Started |
 | Split Data for both two step training process | 03-06 | 03-07 | Paul | Not Started |
 | Split Data for both two step training process | 03-06 | 03-07 | Paul | Not Started|
 | Data processing: Research on compression defects removal | N/A | 03-07 | William| Ongoing |
+| Write Introduction and Alternate Model Description for Transfer Learning | 03-06 | 03-07 | Vedansh | Ongoing |
 | Dummy Task Holder Dummy task holder  | 02-02 | 02-06 | William | Incomplete |
 | Dummy Task Holder Dummy task holder  | N/A | 02-06 | All Members | Ongoing |
 | Dummy Task Holder Dummy task holder | N/A | 02-06 | All Members | Ongoing |
