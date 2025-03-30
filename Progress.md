@@ -12,3 +12,15 @@ William:
 
 * Can I split a small portion of the data without unzipping?
 
+### March 29:
+ 
+RandomChop Transformation applies when you return a batch from Data Loader
+ `images, _ in dataloader:`
+
+This is good for the training dataset but bad for validation.
+Use centerchop for validation dataset, speed things up and more reliable
+
+num_workers = [GPU_CUDA_CORES] / [BATCH_SIZE] (empirical rule)
+
+### March 30:
+Modified Nathan's classifier: Add global pooling, activation function and reduce kernel and padding in first layer ...
