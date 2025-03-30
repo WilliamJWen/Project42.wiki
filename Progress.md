@@ -24,3 +24,6 @@ num_workers = [GPU_CUDA_CORES] / [BATCH_SIZE] (empirical rule)
 
 ### March 30:
 Modified Nathan's classifier: Add global pooling, activation function and reduce kernel and padding in first layer ...
+
+copy the data from google drive to /content/ will speed things up a lot
+
